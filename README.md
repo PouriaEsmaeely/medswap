@@ -6,8 +6,8 @@
 
 پلتفرم معرفی پزشکان جایگزین در فرانسه. پزشک تاریخ غیبتش را ثبت می‌کند و پزشک جایگزین برای همان تاریخ پیدا می‌شود.
 
-**سایت:** [medswap-ten.vercel.app](https://medswap-ten.vercel.app)
-**نقش من:** Front-end، با همکاری حسین عبدلی
+**سایت:** [medswap-ten.vercel.app](https://medswap-ten.vercel.app)<br>
+**نقش من:** Front-end، با همکاری حسین عبدلی<br>
 **تکنولوژی‌ها:** Vue.js، Vite، Tailwind CSS
 
 ## این ریپو دو بخش دارد
